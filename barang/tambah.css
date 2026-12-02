@@ -1,0 +1,209 @@
+* {
+    box-sizing: border-box;
+}
+
+.tambah-body {
+    margin: 0;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    background-color: #f8f9fa;
+    color: #212529;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.tambah-container {
+    width: 100%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.tambah-card {
+    background-color: #ffffff;
+    padding: 24px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.tambah-title {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+.tambah-field {
+    margin-bottom: 16px;
+}
+
+.tambah-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.tambah-col {
+    flex: 1 1 220px;
+    min-width: 0;
+    margin-bottom: 16px;
+}
+
+.tambah-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #212529;
+}
+
+.tambah-input,
+.tambah-select,
+.tambah-textarea {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tambah-input:focus,
+.tambah-select:focus,
+.tambah-textarea:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.18);
+}
+
+.tambah-textarea {
+    resize: vertical;
+}
+
+.tambah-upload-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.tambah-file-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 6px 10px;
+}
+
+.tambah-hidden {
+    display: none;
+}
+
+.tambah-nowrap {
+    white-space: nowrap;
+}
+
+.tambah-help {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.tambah-file-list {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    font-size: 0.875rem;
+}
+
+.tambah-file-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 4px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.tambah-file-list li:last-child {
+    border-bottom: none;
+}
+
+.tambah-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 8px;
+}
+
+.tambah-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 14px;
+    font-size: 0.925rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-decoration: none;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.tambah-btn-sm {
+    padding: 6px 10px;
+    font-size: 0.825rem;
+}
+
+.tambah-btn-bold {
+    font-weight: 700;
+}
+
+.tambah-btn-primary {
+    color: #ffffff;
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.tambah-btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.tambah-btn-outline-primary {
+    color: #0d6efd;
+    background-color: transparent;
+    border-color: #0d6efd;
+}
+
+.tambah-btn-outline-primary:hover {
+    color: #ffffff;
+    background-color: #0d6efd;
+}
+
+.tambah-btn-secondary {
+    color: #ffffff;
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+.tambah-btn-secondary:hover {
+    background-color: #5c636a;
+    border-color: #565e64;
+}
+
+/* [MASUKKAN FOTO / GAMBAR DI SINI: atur gaya tampilan gambar jika ditambahkan secara manual di halaman tambah laporan] */
+.tambah-media-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
